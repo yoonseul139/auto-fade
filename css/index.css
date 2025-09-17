@@ -1,0 +1,74 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+ul {
+  list-style: none;
+}
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*header*/
+header {
+  width: 100%;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 10;
+}
+
+header ul {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+header li {
+  width: calc(100% / 4);
+  background-color: #ccc;
+}
+
+header li a {
+  display: block;
+  padding: 20px 0px;
+}
+
+header li:hover {
+  background-color: #222;
+  color: #fff;
+}
+
+/*container*/
+#container {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+}
+#container section {
+  width: 100%;
+  height: 100%;
+}
+#container .page1 {
+  background-color: orange;
+}
+
+#container .page2 {
+  background-color: tomato;
+}
+#container .page3 {
+  background-color: yellow;
+}
+#container .page4 {
+  background-color: pink;
+}
+
+#container h2 {
+  height: 100%;
+  /* text-align: center; */
+  display: flex;
+  /* width: 100%; */
+  justify-content: center;
+  align-items: center;
+}
